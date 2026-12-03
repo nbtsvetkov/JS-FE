@@ -5,17 +5,14 @@ function charInRange(ch1, ch2) {
 
     if (start < end) {
         for (let i = start + 1; i < end; i++) {
-        chars.push(String.fromCharCode(i));
-    }
+            chars.push(String.fromCharCode(i));
+        }
     } else {
         for (let i = end + 1; i < start; i++)
-            chars.push(String.fromCharCode(i)
-        )
+            chars.push(String.fromCharCode(i));
     }
 
-    
-
-    console.log(chars.join(" "))
+    console.log(chars.join(" "));
 }
 
-charInRange('C','#')
+charInRange("C", "#");

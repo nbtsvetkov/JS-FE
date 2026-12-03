@@ -9,4 +9,4 @@ function palindrome(arr) {
 	}
 }
 
-palindrome([123, 323, 421, 121]);
+palindrome([123, 323, 421, 121]); 
