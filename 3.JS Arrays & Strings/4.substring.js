@@ -3,4 +3,4 @@ function substring(string, num1, num2) {
     console.log(newString)
 }
 
-substring('ASentence', 1, 8)
+substring('ASentence', 1, 8)  
