@@ -9,3 +9,9 @@ function matrix(n) {
 }
 
 matrix(3);
+
+
+function matrix(n) {
+	let arr = new Array(n)
+	arr.fill(new Array(n).fill(n))
+}
